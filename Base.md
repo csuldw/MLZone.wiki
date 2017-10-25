@@ -10,7 +10,7 @@ public interface BaseMapper<T>
 
     public int delete(Object params);    
 
-	public int deleteById(@Param("id")Serializable id);
+    public int deleteById(@Param("id")Serializable id);
 
     public int update(T t);
     
