@@ -1,10 +1,14 @@
+一个基本的接口，定义一写公共方法。
+
 ```
+package com.mlzone.csuldw.dao;
+
 import java.io.Serializable;
 import java.util.List;
 
 import org.apache.ibatis.annotations.Param;
 
-public interface Base<T>
+public interface BaseMapper<T>
 {    
     public int save(T t);
 
